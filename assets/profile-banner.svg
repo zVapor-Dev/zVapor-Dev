@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-labelledby="title description">
+  <title id="title">Vapor</title>
+  <desc id="description">A colorful wordmark with geometric accents in violet, coral and teal.</desc>
+  <rect width="900" height="230" rx="18" fill="#17132d"/>
+  <path d="M0 183L248 0H414L118 230H18C8 230 0 222 0 212Z" fill="#32225c"/>
+  <path d="M692 0H882C892 0 900 8 900 18V230H750L844 111Z" fill="#29204c"/>
+  <circle cx="776" cy="111" r="72" fill="#8f75ed"/>
+  <circle cx="776" cy="111" r="47" fill="#17132d"/>
+  <circle cx="776" cy="111" r="19" fill="#ffb38f"/>
+  <path d="M641 39h27v27h-27z" fill="#5ed5ca" transform="rotate(18 654.5 52.5)"/>
+  <path d="M640 177h20v20h-20z" fill="#ffb38f" transform="rotate(18 650 187)"/>
+  <path d="M849 32h10v10h-10zM702 183h10v10h-10z" fill="#f3c7ef"/>
+  <text x="54" y="139" fill="#f8f5ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-weight="800" font-size="102" letter-spacing="3">VAPOR<tspan fill="#ffb38f">.</tspan></text>
+  <path d="M60 165h49" stroke="#5ed5ca" stroke-width="5" stroke-linecap="round"/>
+  <path d="M120 165h24" stroke="#ffb38f" stroke-width="5" stroke-linecap="round"/>
+</svg>

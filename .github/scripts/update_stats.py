@@ -13,12 +13,14 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[2]
 THEMES = {
     "light": {
-        "background": "#ffffff", "border": "#e2e8f0", "text": "#0f172a",
-        "muted": "#475569", "accent": "#7c3aed", "track": "#f1f5f9",
+        "background": "#fcfaff", "border": "#ded4ef", "text": "#241b39",
+        "muted": "#584d6a", "accent": "#6941b5", "track": "#eee8f5",
+        "metrics": ("#6941b5", "#a83654", "#007779"),
     },
     "dark": {
-        "background": "#0d1117", "border": "#30363d", "text": "#f0f6fc",
-        "muted": "#9da7b3", "accent": "#c4b5fd", "track": "#21262d",
+        "background": "#1b1730", "border": "#514367", "text": "#f8f5ff",
+        "muted": "#c6bbd8", "accent": "#cbb9ff", "track": "#37304b",
+        "metrics": ("#cbb9ff", "#ffb5a7", "#68ded2"),
     },
 }
 LANGUAGE_COLORS = {
@@ -113,8 +115,11 @@ def card(title: str, subtitle: str, body: str, theme: dict, updated: str) -> str
         'Arial, sans-serif; }</style>\n'
         f'<rect x="0.5" y="0.5" width="439" height="329" rx="16" '
         f'fill="{theme["background"]}" stroke="{theme["border"]}"/>\n'
-        + text(24, 35, title, theme["text"], 21) + "\n"
-        + text(24, 57, subtitle, theme["muted"], 12) + "\n"
+        '<rect x="24" y="17" width="35" height="4" rx="2" fill="#8f75ed"/>\n'
+        '<rect x="64" y="17" width="20" height="4" rx="2" fill="#ff9e85"/>\n'
+        '<rect x="89" y="17" width="12" height="4" rx="2" fill="#5ed5ca"/>\n'
+        + text(24, 46, title, theme["text"], 21) + "\n"
+        + text(24, 66, subtitle, theme["muted"], 12) + "\n"
         + body + "\n"
         + text(24, 310, f"Updated {updated} UTC / Public data only", theme["muted"], 10)
         + "\n</svg>\n"
@@ -126,7 +131,7 @@ def stats_card(metrics: list[tuple[str, int]], theme: dict, updated: str) -> str
     for index, (label, value) in enumerate(metrics):
         x = 24 + (index % 2) * 208
         y = 110 + (index // 2) * 75
-        rows.append(text(x, y, f"{value:,}", theme["accent"], 30))
+        rows.append(text(x, y, f"{value:,}", theme["metrics"][index % 3], 30))
         rows.append(text(x, y + 22, label, theme["muted"]))
     return card("GitHub activity", "Public profile / All-time totals", "\n".join(rows), theme, updated)
 
@@ -135,7 +140,7 @@ def languages_card(languages: Counter, theme: dict, updated: str) -> str:
     rows = []
     shares = language_shares(languages)
     for index, (name, percentage) in enumerate(shares):
-        y = 89 + index * 34
+        y = 96 + index * 33
         color = LANGUAGE_COLORS.get(name, theme["accent"])
         rows.append(text(24, y, name, theme["text"]))
         rows.append(text(416, y, f"{percentage:.1f}%", theme["muted"], anchor="end"))

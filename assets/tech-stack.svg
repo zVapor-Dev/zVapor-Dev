@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="52" viewBox="0 0 420 52" role="img" aria-labelledby="title">
+  <title id="title">JavaScript, TypeScript, Python, C#, React, HTML5, and CSS3</title>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-weight="700" text-anchor="middle">
+    <rect x="0" y="2" width="50" height="48" rx="9" fill="#f3d54e"/><text x="25" y="33" font-size="18" fill="#29220a">JS</text>
+    <rect x="60" y="2" width="50" height="48" rx="9" fill="#2470b9"/><text x="85" y="33" font-size="18" fill="#fff">TS</text>
+    <rect x="120" y="2" width="50" height="48" rx="9" fill="#28668f"/><text x="145" y="33" font-size="16" fill="#fff">PY</text>
+    <rect x="180" y="2" width="50" height="48" rx="9" fill="#6941a5"/><text x="205" y="33" font-size="18" fill="#fff">C#</text>
+    <rect x="240" y="2" width="50" height="48" rx="9" fill="#98e1e4"/><text x="265" y="31" font-size="11" fill="#15393d">REACT</text>
+    <rect x="300" y="2" width="50" height="48" rx="9" fill="#a63b21"/><text x="325" y="31" font-size="12" fill="#fff">HTML</text>
+    <rect x="360" y="2" width="50" height="48" rx="9" fill="#2764a7"/><text x="385" y="32" font-size="14" fill="#fff">CSS</text>
+  </g>
+</svg>

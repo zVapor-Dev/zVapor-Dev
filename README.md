@@ -1,22 +1,25 @@
 <div align="center">
 
+<img src="assets/profile-banner.svg" width="100%" alt="A colorful Vapor wordmark with geometric accents.">
+
 <h1>Hi, I'm Vapor 👋</h1>
 <p><strong>Self-taught developer from the Netherlands.</strong></p>
 
 <p>
-  <a href="https://www.youtube.com/channel/UC_5OviHDM8jM8gZ95Z3Yp4Q">YouTube</a> &nbsp; / &nbsp;
-  <a href="https://instagram.com/zVapor_">Instagram</a> &nbsp; / &nbsp;
-  <a href="https://twitch.tv/zVapor_">Twitch</a> &nbsp; / &nbsp;
-  <a href="https://discord.gg/fasAef6dKr">Discord</a> &nbsp; / &nbsp;
-  <a href="https://top.gg/bot/941052587837378570">My Discord bot</a>
+  <a href="https://www.youtube.com/channel/UC_5OviHDM8jM8gZ95Z3Yp4Q"><img src="assets/social-youtube.svg" alt="YouTube"></a>
+  <a href="https://instagram.com/zVapor_"><img src="assets/social-instagram.svg" alt="Instagram"></a>
+  <a href="https://twitch.tv/zVapor_"><img src="assets/social-twitch.svg" alt="Twitch"></a>
+  <a href="https://discord.gg/fasAef6dKr"><img src="assets/social-discord.svg" alt="Discord"></a>
+  <a href="https://top.gg/bot/941052587837378570"><img src="assets/social-bot.svg" alt="My Discord bot on top.gg"></a>
 </p>
 </div>
 
 ## Tech stack
 
-**Languages** &nbsp; `JavaScript` `TypeScript` `Python` `C#`
-
-**Web** &nbsp; `React` `HTML5` `CSS3`
+<p>
+  <img src="assets/tech-stack.svg" width="420" alt="JavaScript, TypeScript, Python, C#, React, HTML5, and CSS3">
+</p>
+<p><sub>JavaScript · TypeScript · Python · C# · React · HTML5 · CSS3</sub></p>
 
 ## GitHub at a glance
 
