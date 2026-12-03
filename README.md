@@ -1,51 +1,48 @@
-<h2 align="left">Hi 👋! My name is Vapor and I'm a Self-Taught Developer, from the Netherlands</h2>
-
-###
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&username=zVapor-Dev" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&username=zVapor-Dev" height="150" alt="languages graph"  />
+
+<h1>Hi, I'm Vapor 👋</h1>
+<p><strong>Self-taught developer from the Netherlands.</strong></p>
+
+<p>
+  <a href="https://www.youtube.com/channel/UC_5OviHDM8jM8gZ95Z3Yp4Q">YouTube</a> &nbsp; / &nbsp;
+  <a href="https://instagram.com/zVapor_">Instagram</a> &nbsp; / &nbsp;
+  <a href="https://twitch.tv/zVapor_">Twitch</a> &nbsp; / &nbsp;
+  <a href="https://discord.gg/fasAef6dKr">Discord</a> &nbsp; / &nbsp;
+  <a href="https://top.gg/bot/941052587837378570">My Discord bot</a>
+</p>
 </div>
 
-###
+## Tech stack
 
-<br clear="both">
+**Languages** &nbsp; `JavaScript` `TypeScript` `Python` `C#`
 
-<img align="right" height="150" src="https://cdn.discordapp.com/avatars/501700626690998280/cbb7036dc635697ffeb9520970dd8f27.png"  />
+**Web** &nbsp; `React` `HTML5` `CSS3`
 
-###
+## GitHub at a glance
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" width="42" alt="javascript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" height="30" width="42" alt="typescript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" width="42" alt="react logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" width="42" alt="html5 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" width="42" alt="css3 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" width="42" alt="python logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" width="42" alt="csharp logo"  />
-</div>
+A daily snapshot of my public GitHub activity.
 
-###
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+    <img src="assets/stats-light.svg" width="420" alt="Public GitHub statistics: repositories, stars, followers, pull requests, issues, and forks received.">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+    <img src="assets/languages-light.svg" width="420" alt="Most-used languages across my original public repositories, measured by code size.">
+  </picture>
+</p>
 
-<a href="https://top.gg/bot/941052587837378570">
-  <img src="https://top.gg/api/widget/941052587837378570.svg">
-</a>
+<details>
+<summary>About these statistics</summary>
 
-###
+- Repository and follower counts come from GitHub's public API. The repository count includes forks.
+- Stars and forks received are totals across my original (non-fork) public repositories.
+- Pull requests and issues count my public contributions across GitHub, including open and closed items.
+- Language percentages measure code bytes in original public repositories, including archived projects. They are not a measure of proficiency or time spent coding.
 
-<div align="left">
-  <a href="https://www.youtube.com/channel/UC_5OviHDM8jM8gZ95Z3Yp4Q" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  </a>
-  <a href="https://instagram.com/zVapor_" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="https://twitch.tv/zVapor_" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitch logo"  />
-  </a>
-  <a href="https://discord.gg/fasAef6dKr" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-</div>
+These cards are stored in this repository, with no external image service or personal access token required. The **Update profile stats** workflow refreshes them daily at 06:17 UTC and can also be run manually from the Actions tab. Each card shows its last successful update; if an API request fails, the previous cards remain visible.
 
-###
+The workflow uses the built-in `GITHUB_TOKEN` with repository contents write permission to commit only the generated SVGs. Branch rules must allow these bot commits. If GitHub disables scheduled runs after repository inactivity, re-enable the workflow from the Actions tab.
+
+</details>
