@@ -76,6 +76,19 @@ class ProfileStatsTests(unittest.TestCase):
             self.assertIn("A&amp;B &lt;test&gt;", cards[1])
             self.assertIn("No public language data yet.", cards[2])
 
+    def test_theme_text_meets_contrast_requirements(self):
+        def luminance(color):
+            channels = [int(color[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+            linear = [value / 12.92 if value <= 0.04045 else ((value + 0.055) / 1.055) ** 2.4 for value in channels]
+            return sum(value * weight for value, weight in zip(linear, (0.2126, 0.7152, 0.0722)))
+
+        for theme in update_stats.THEMES.values():
+            background = luminance(theme["background"])
+            for color in (theme["text"], theme["muted"], *theme["metrics"]):
+                foreground = luminance(color)
+                contrast = (max(background, foreground) + 0.05) / (min(background, foreground) + 0.05)
+                self.assertGreaterEqual(contrast, 4.5, (color, theme["background"]))
+
 
 if __name__ == "__main__":
     unittest.main()
