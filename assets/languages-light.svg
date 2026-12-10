@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="330" viewBox="0 0 440 330" role="img" aria-labelledby="title description">
 <title id="title">Most-used languages</title>
-<desc id="description">Original public repositories / Code bytes. Updated 2026-12-09 UTC.</desc>
+<desc id="description">Original public repositories / Code bytes. Updated 2026-12-10 UTC.</desc>
 <style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }</style>
 <rect x="0.5" y="0.5" width="439" height="329" rx="16" fill="#fcfaff" stroke="#ded4ef"/>
 <rect x="24" y="17" width="35" height="4" rx="2" fill="#8f75ed"/>
@@ -9,28 +9,28 @@
 <text x="24" y="46" fill="#241b39" font-size="21" text-anchor="start">Most-used languages</text>
 <text x="24" y="66" fill="#584d6a" font-size="12" text-anchor="start">Original public repositories / Code bytes</text>
 <text x="24" y="96" fill="#241b39" font-size="13" text-anchor="start">JavaScript</text>
-<text x="416" y="96" fill="#584d6a" font-size="13" text-anchor="end">28.4%</text>
+<text x="416" y="96" fill="#584d6a" font-size="13" text-anchor="end">39.6%</text>
 <rect x="24" y="104" width="392" height="6" rx="3" fill="#eee8f5"/>
-<rect x="24" y="104" width="111.36" height="6" rx="3" fill="#f1e05a"/>
+<rect x="24" y="104" width="155.11" height="6" rx="3" fill="#f1e05a"/>
 <text x="24" y="129" fill="#241b39" font-size="13" text-anchor="start">TypeScript</text>
-<text x="416" y="129" fill="#584d6a" font-size="13" text-anchor="end">27.1%</text>
+<text x="416" y="129" fill="#584d6a" font-size="13" text-anchor="end">38.7%</text>
 <rect x="24" y="137" width="392" height="6" rx="3" fill="#eee8f5"/>
-<rect x="24" y="137" width="106.26" height="6" rx="3" fill="#3178c6"/>
-<text x="24" y="162" fill="#241b39" font-size="13" text-anchor="start">HTML</text>
-<text x="416" y="162" fill="#584d6a" font-size="13" text-anchor="end">25.8%</text>
+<rect x="24" y="137" width="151.77" height="6" rx="3" fill="#3178c6"/>
+<text x="24" y="162" fill="#241b39" font-size="13" text-anchor="start">Python</text>
+<text x="416" y="162" fill="#584d6a" font-size="13" text-anchor="end">10.9%</text>
 <rect x="24" y="170" width="392" height="6" rx="3" fill="#eee8f5"/>
-<rect x="24" y="170" width="101.19" height="6" rx="3" fill="#e34c26"/>
-<text x="24" y="195" fill="#241b39" font-size="13" text-anchor="start">Python</text>
-<text x="416" y="195" fill="#584d6a" font-size="13" text-anchor="end">8.5%</text>
+<rect x="24" y="170" width="42.74" height="6" rx="3" fill="#3572a5"/>
+<text x="24" y="195" fill="#241b39" font-size="13" text-anchor="start">CSS</text>
+<text x="416" y="195" fill="#584d6a" font-size="13" text-anchor="end">5.8%</text>
 <rect x="24" y="203" width="392" height="6" rx="3" fill="#eee8f5"/>
-<rect x="24" y="203" width="33.48" height="6" rx="3" fill="#3572a5"/>
-<text x="24" y="228" fill="#241b39" font-size="13" text-anchor="start">CSS</text>
-<text x="416" y="228" fill="#584d6a" font-size="13" text-anchor="end">6.7%</text>
+<rect x="24" y="203" width="22.90" height="6" rx="3" fill="#663399"/>
+<text x="24" y="228" fill="#241b39" font-size="13" text-anchor="start">Java</text>
+<text x="416" y="228" fill="#584d6a" font-size="13" text-anchor="end">4.2%</text>
 <rect x="24" y="236" width="392" height="6" rx="3" fill="#eee8f5"/>
-<rect x="24" y="236" width="26.08" height="6" rx="3" fill="#663399"/>
+<rect x="24" y="236" width="16.55" height="6" rx="3" fill="#b07219"/>
 <text x="24" y="261" fill="#241b39" font-size="13" text-anchor="start">Other</text>
-<text x="416" y="261" fill="#584d6a" font-size="13" text-anchor="end">3.5%</text>
+<text x="416" y="261" fill="#584d6a" font-size="13" text-anchor="end">0.7%</text>
 <rect x="24" y="269" width="392" height="6" rx="3" fill="#eee8f5"/>
-<rect x="24" y="269" width="13.64" height="6" rx="3" fill="#8b949e"/>
-<text x="24" y="310" fill="#584d6a" font-size="10" text-anchor="start">Updated 2026-12-09 UTC / Public data only</text>
+<rect x="24" y="269" width="2.92" height="6" rx="3" fill="#8b949e"/>
+<text x="24" y="310" fill="#584d6a" font-size="10" text-anchor="start">Updated 2026-12-10 UTC / Public data only</text>
 </svg>

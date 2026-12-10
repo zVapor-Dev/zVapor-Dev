@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="330" viewBox="0 0 440 330" role="img" aria-labelledby="title description">
 <title id="title">GitHub activity</title>
-<desc id="description">Public profile / All-time totals. Updated 2026-12-09 UTC.</desc>
+<desc id="description">Public profile / All-time totals. Updated 2026-12-10 UTC.</desc>
 <style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }</style>
 <rect x="0.5" y="0.5" width="439" height="329" rx="16" fill="#fcfaff" stroke="#ded4ef"/>
 <rect x="24" y="17" width="35" height="4" rx="2" fill="#8f75ed"/>
@@ -8,7 +8,7 @@
 <rect x="89" y="17" width="12" height="4" rx="2" fill="#5ed5ca"/>
 <text x="24" y="46" fill="#241b39" font-size="21" text-anchor="start">GitHub activity</text>
 <text x="24" y="66" fill="#584d6a" font-size="12" text-anchor="start">Public profile / All-time totals</text>
-<text x="24" y="110" fill="#6941b5" font-size="30" text-anchor="start">23</text>
+<text x="24" y="110" fill="#6941b5" font-size="30" text-anchor="start">22</text>
 <text x="24" y="132" fill="#584d6a" font-size="13" text-anchor="start">Public repositories</text>
 <text x="232" y="110" fill="#a83654" font-size="30" text-anchor="start">1</text>
 <text x="232" y="132" fill="#584d6a" font-size="13" text-anchor="start">Stars earned</text>
@@ -20,5 +20,5 @@
 <text x="24" y="282" fill="#584d6a" font-size="13" text-anchor="start">Public issues</text>
 <text x="232" y="260" fill="#007779" font-size="30" text-anchor="start">0</text>
 <text x="232" y="282" fill="#584d6a" font-size="13" text-anchor="start">Forks received</text>
-<text x="24" y="310" fill="#584d6a" font-size="10" text-anchor="start">Updated 2026-12-09 UTC / Public data only</text>
+<text x="24" y="310" fill="#584d6a" font-size="10" text-anchor="start">Updated 2026-12-10 UTC / Public data only</text>
 </svg>
